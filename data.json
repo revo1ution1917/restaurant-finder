@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:34:34.376Z",
+ "updated": "2026-12-08T22:15:51.165Z",
  "source": "google-maps-shared-list",
  "count": 379,
  "places": [
@@ -310,8 +310,8 @@
   {
    "id": "5221392705310945581:8834790938572970661",
    "name": "Blinds",
-   "lat": 51.5311685,
-   "lng": -0.0679563,
+   "lat": 51.531220399999995,
+   "lng": -0.0679393,
    "note": "Wine bar with elite snacks",
    "tags": [],
    "area": "Bethnal Green",
@@ -3504,8 +3504,8 @@
   {
    "id": "5221366319175645411:-8323012348306548615",
    "name": "TANGRA",
-   "lat": 51.5137212,
-   "lng": -0.1314571,
+   "lat": 51.513719699999996,
+   "lng": -0.1314627,
    "note": "Veggie Indo chinese",
    "tags": [
     "veggie indo chinese"
@@ -5692,8 +5692,8 @@
   {
    "id": "5221392735398737877:2983153719294528283",
    "name": "Mad Cats",
-   "lat": 51.5248229,
-   "lng": -0.0724036,
+   "lat": 51.5248499,
+   "lng": -0.0724119,
    "note": null,
    "tags": [],
    "area": "Shoreditch",
