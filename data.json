@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:41:31.883Z",
+ "updated": "2026-12-11T11:57:32.679Z",
  "source": "google-maps-shared-list",
  "count": 379,
  "places": [
@@ -3504,8 +3504,8 @@
   {
    "id": "5221366319175645411:-8323012348306548615",
    "name": "TANGRA",
-   "lat": 51.513719699999996,
-   "lng": -0.1314627,
+   "lat": 51.5137211,
+   "lng": -0.1314579,
    "note": "Veggie Indo chinese",
    "tags": [
     "veggie indo chinese"
