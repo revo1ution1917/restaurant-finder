@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:57:32.679Z",
+ "updated": "2026-12-12T08:38:23.715Z",
  "source": "google-maps-shared-list",
  "count": 379,
  "places": [
@@ -4899,8 +4899,8 @@
   {
    "id": "5221366121675944825:-3444125385586151554",
    "name": "Garlic & Shots",
-   "lat": 51.513848499999995,
-   "lng": -0.1315,
+   "lat": 51.513844299999995,
+   "lng": -0.1315438,
    "note": "Vampire themed bar",
    "tags": [
     "vampire themed bar"
