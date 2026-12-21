@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:46:53.918Z",
+ "updated": "2026-12-21T23:29:26.810Z",
  "source": "google-maps-shared-list",
  "count": 379,
  "places": [
@@ -2822,8 +2822,8 @@
   {
    "id": "5221393622887222517:-7405829980495096790",
    "name": "KAIHO Japanese cafe/bar",
-   "lat": 51.534766399999995,
-   "lng": -0.11745799999999999,
+   "lat": 51.5347576,
+   "lng": -0.11731549999999999,
    "note": null,
    "tags": [],
    "area": "King's Cross",
