@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:56:01.568Z",
+ "updated": "2026-12-21T12:46:53.918Z",
  "source": "google-maps-shared-list",
  "count": 379,
  "places": [
@@ -310,7 +310,7 @@
   {
    "id": "5221392705310945581:8834790938572970661",
    "name": "Blinds",
-   "lat": 51.5311679,
+   "lat": 51.5311678,
    "lng": -0.0679565,
    "note": "Wine bar with elite snacks",
    "tags": [],
