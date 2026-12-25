@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:59:34.841Z",
+ "updated": "2026-12-25T21:52:52.436Z",
  "source": "google-maps-shared-list",
  "count": 379,
  "places": [
@@ -2822,8 +2822,8 @@
   {
    "id": "5221393622887222517:-7405829980495096790",
    "name": "KAIHO Japanese cafe/bar",
-   "lat": 51.5347576,
-   "lng": -0.11731549999999999,
+   "lat": 51.534766399999995,
+   "lng": -0.11745799999999999,
    "note": null,
    "tags": [],
    "area": "King's Cross",
@@ -3504,8 +3504,8 @@
   {
    "id": "5221366319175645411:-8323012348306548615",
    "name": "TANGRA",
-   "lat": 51.5137211,
-   "lng": -0.1314579,
+   "lat": 51.513719699999996,
+   "lng": -0.1314627,
    "note": "Veggie Indo chinese",
    "tags": [
     "veggie indo chinese"
