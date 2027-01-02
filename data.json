@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:37:35.977Z",
+ "updated": "2027-01-02T03:13:18.948Z",
  "source": "google-maps-shared-list",
  "count": 379,
  "places": [
@@ -1458,8 +1458,8 @@
   {
    "id": "0:1424757161028413542",
    "name": "Dorian Restaurant",
-   "lat": 51.516642499999996,
-   "lng": -0.2006354,
+   "lat": 51.5166451,
+   "lng": -0.2006357,
    "note": null,
    "tags": [],
    "area": "Notting Hill",
